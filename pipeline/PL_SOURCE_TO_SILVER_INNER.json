@@ -304,15 +304,6 @@
 				}
 			},
 			{
-				"name": "Switch1",
-				"type": "Switch",
-				"dependsOn": [],
-				"userProperties": [],
-				"typeProperties": {
-					"cases": []
-				}
-			},
-			{
 				"name": "Check source system",
 				"type": "Switch",
 				"dependsOn": [
